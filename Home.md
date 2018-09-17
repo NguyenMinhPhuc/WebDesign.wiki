@@ -1,5 +1,5 @@
-* [1 GIỚI THIỆU INTERNET VÀ THIẾT KẾ WEB]()
-   *GIỚI THIỆU
+* [1 GIỚI THIỆU INTERNET VÀ THIẾT KẾ WEB](https://github.com/NguyenMinhPhuc/WebDesign/wiki/Ch%C6%B0%C6%A1ng-01:-Gi%E1%BB%9Bi-thi%E1%BB%87u-v%E1%BB%81-thi%E1%BA%BFt-k%E1%BA%BF-web-v%C3%A0-Internet)
+   * GIỚI THIỆU
    * PROJECT – TẠO TRANG WEB CƠ BẢN
    * KHÁM PHÁ INTERNET (EXPLORING THE INTERNET)
    * LẬP KẾ HOẠCH ĐỂ XÂY DỰNG 1 WEBSITE (PLANNING A WEBSITE)
